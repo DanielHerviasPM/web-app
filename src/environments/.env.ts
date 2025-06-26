@@ -2,8 +2,8 @@
 /* tslint:disable */
 export default {
   'mifos_x': {
-    'version': '250508',
-    'hash': '3c6b70ad'
+    'version': '250626',
+    'hash': 'gcf693b0f'
   },
   'allow_switching_backend_instance': true
 };
