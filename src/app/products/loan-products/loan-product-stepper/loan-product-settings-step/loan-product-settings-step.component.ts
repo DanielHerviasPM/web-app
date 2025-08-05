@@ -266,7 +266,8 @@ export class LoanProductSettingsStepComponent implements OnInit {
           repaymentEvery: this.loanProductsTemplate.allowAttributeOverrides.repaymentEvery,
           graceOnPrincipalAndInterestPayment:
             this.loanProductsTemplate.allowAttributeOverrides.graceOnPrincipalAndInterestPayment,
-          graceOnArrearsAgeing: this.loanProductsTemplate.allowAttributeOverrides.graceOnArrearsAgeing
+          graceOnArrearsAgeing: this.loanProductsTemplate.allowAttributeOverrides.graceOnArrearsAgeing,
+          balloonRepaymentAmount: this.loanProductsTemplate.allowAttributeOverrides.balloonRepaymentAmount
         }
       });
     }
@@ -324,7 +325,8 @@ export class LoanProductSettingsStepComponent implements OnInit {
         inArrearsTolerance: [true],
         repaymentEvery: [true],
         graceOnPrincipalAndInterestPayment: [true],
-        graceOnArrearsAgeing: [true]
+        graceOnArrearsAgeing: [true],
+        balloonRepaymentAmount: [true]
       }),
       delinquencyBucketId: [''],
       enableDownPayment: [false],
@@ -595,7 +597,8 @@ export class LoanProductSettingsStepComponent implements OnInit {
             inArrearsTolerance: true,
             repaymentEvery: true,
             graceOnPrincipalAndInterestPayment: true,
-            graceOnArrearsAgeing: true
+            graceOnArrearsAgeing: true,
+            balloonRepaymentAmount: true
           });
         } else {
           allowAttributeOverrides.patchValue({
@@ -606,7 +609,8 @@ export class LoanProductSettingsStepComponent implements OnInit {
             inArrearsTolerance: false,
             repaymentEvery: false,
             graceOnPrincipalAndInterestPayment: false,
-            graceOnArrearsAgeing: false
+            graceOnArrearsAgeing: false,
+            balloonRepaymentAmount: false
           });
         }
       });

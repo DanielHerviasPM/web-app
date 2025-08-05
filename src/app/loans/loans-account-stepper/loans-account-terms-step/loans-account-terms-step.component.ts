@@ -285,6 +285,9 @@ export class LoansAccountTermsStepComponent implements OnInit, OnChanges {
       if (!allowAttributeOverrides.graceOnArrearsAgeing) {
         this.loansAccountTermsForm.controls.graceOnArrearsAgeing.disable();
       }
+      if (!allowAttributeOverrides.balloonRepaymentAmount) {
+        this.loansAccountTermsForm.controls.balloonRepaymentAmount.disable();
+      }
       this.setOptions();
 
       this.loansAccountTermsForm.removeControl('maxOutstandingLoanBalance');

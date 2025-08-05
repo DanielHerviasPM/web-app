@@ -163,6 +163,7 @@ export interface AllowAttributeOverrides {
   repaymentEvery: boolean;
   graceOnPrincipalAndInterestPayment: boolean;
   graceOnArrearsAgeing: boolean;
+  balloonRepaymentAmount: boolean;
   isNew: boolean;
 }
 

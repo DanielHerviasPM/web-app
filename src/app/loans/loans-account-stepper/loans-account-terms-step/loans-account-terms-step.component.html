@@ -66,6 +66,11 @@
       <input type="number" matInput formControlName="fixedEmiAmount" />
     </mat-form-field>
 
+    <mat-form-field class="flex-fill flex-23" *ngIf="loansAccountTermsData?.product?.allowAttributeOverrides?.balloonRepaymentAmount">
+      <mat-label>{{ 'labels.inputs.Balloon Repayment Amount' | translate }}</mat-label>
+      <input type="number" matInput formControlName="balloonRepaymentAmount" />
+    </mat-form-field>
+
     <mat-form-field class="flex-fill flex-23" (click)="repaymentsPicker.open()">
       <mat-label>{{ 'labels.inputs.First repayment on' | translate }}</mat-label>
       <input
